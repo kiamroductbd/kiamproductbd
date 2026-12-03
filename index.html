@@ -441,6 +441,85 @@ body{background:#f3f4f6}
 #products .card-actions .btn{width:100%!important;max-width:none!important;justify-self:stretch!important;box-sizing:border-box;white-space:normal;line-height:1.25}
 #products .card .badge{font-size:11px;padding:3px 8px;left:6px;top:6px}
 
+/* ===== দ্বিতীয় দফা: আরও Othoba-র কাছাকাছি ===== */
+.head.mk{background:#c8101a!important;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.head.mk .top{flex-wrap:nowrap;gap:8px}
+.head.mk .brand b{color:#fff}.head.mk .brand span{color:#ffe1e1}
+.head.mk .brand img{width:44px;height:44px;border-radius:8px;background:#fff}
+.head.mk .brand div{display:none}
+@media(min-width:700px){.head.mk .brand div{display:block}}
+.head.mk .search{order:2!important;flex:1 1 0!important;border:0;border-radius:8px}
+.head.mk .top-actions{order:3!important;margin-left:0!important;gap:6px}
+.head.mk .top-actions .btn-call{display:none}
+@media(min-width:700px){.head.mk .top-actions .btn-call{display:inline-flex;background:#fff;color:#c8101a}}
+.head.mk .cart-btn{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.head.mk .cart-btn .lbl{display:none}@media(min-width:700px){.head.mk .cart-btn .lbl{display:inline}}
+.catnav{background:#fff}
+/* গোল আইকন */
+.circles{display:flex;gap:14px;overflow-x:auto;padding:14px 2px 8px;scrollbar-width:none}
+.circles::-webkit-scrollbar{display:none}
+.cc{flex:none;width:76px;display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;color:inherit;text-align:center}
+.cc .ring{width:68px;height:68px;border-radius:50%;background:linear-gradient(135deg,#ffe3e3,#fff3d6);display:grid;place-items:center;overflow:hidden;border:2px solid #fff;box-shadow:0 0 0 2px #f4c7c7}
+.cc .ring img{width:100%;height:100%;object-fit:cover!important;border-radius:50%}
+.cc .ring b{color:#c8101a;font-size:15px}
+.cc i{font-style:normal;font-size:11.5px;font-weight:600;line-height:1.25}
+@media(min-width:900px){.circles{justify-content:center;gap:22px}.cc{width:92px}.cc .ring{width:84px;height:84px}.cc i{font-size:12.5px}}
+/* ঘুরন্ত ব্যানার */
+.carousel{position:relative;border-radius:12px;overflow:hidden;margin-top:6px}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.sl{flex:0 0 100%;scroll-snap-align:start;display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:#fff;min-height:170px;overflow:hidden}
+.sl0{display:block;background:#fff;min-height:0}.sl0 picture,.sl0 img{display:block;width:100%;height:auto}
+.sl1{background:linear-gradient(120deg,#8e0b13,#e8454d)}.sl2{background:linear-gradient(120deg,#0b5d2e,#2bb868)}.sl3{background:linear-gradient(120deg,#2b1a6e,#7a45d6)}
+.sl-t{display:flex;flex-direction:column;gap:6px;padding:16px;max-width:60%}
+.sl-t b{font-size:clamp(18px,5vw,30px);line-height:1.25}.sl-t span{font-size:13.5px;opacity:.95}
+.sl-t em{font-style:normal;align-self:flex-start;margin-top:6px;background:#ffd75e;color:#222;padding:6px 14px;border-radius:999px;font-weight:700;font-size:13px}
+.sl-i{width:38%;align-self:stretch;padding:10px}
+.sl-i img{width:100%;height:100%;object-fit:cover;border-radius:12px;background:#fff}
+.dots{position:absolute;left:0;right:0;bottom:8px;display:flex;justify-content:center;gap:6px}
+.dot{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.6);cursor:pointer}.dot.on{background:#c8101a;width:20px;border-radius:6px}
+@media(min-width:900px){.sl{min-height:300px}.sl-t{padding:36px 48px}.sl-i{width:30%}}
+/* নিয়মের সারি */
+.policy{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.policy a{display:flex;align-items:center;gap:10px;padding:12px;background:var(--surface,#fff);border:1px solid var(--line,#e5e7eb);border-radius:10px;text-decoration:none;color:inherit}
+.policy svg{width:30px;height:30px;flex:none;color:#555}.policy b{display:block;font-size:13.5px}.policy small{font-size:12px;opacity:.7}
+/* আজকের সেরা পণ্য */
+.sec-head h2.red{color:#c8101a}
+.hot{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center;padding:12px;background:var(--surface,#fff);border:1.5px solid #9ec5ee;border-radius:10px}
+.hot-img img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;border-radius:8px;background:#fff}
+.hot-b{display:flex;flex-direction:column;gap:8px}.hot-b h3{margin:0;font-size:15px;line-height:1.4}.hot-b h3 a{color:inherit;text-decoration:none}
+.hot-p{font-size:22px;font-weight:800;color:#c8101a}
+.wtag{align-self:flex-start;background:#fff4d1;color:#8a6200;border:1px solid #f0d27a;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:700}
+@media(min-width:900px){.hot{grid-template-columns:320px 1fr}.hot-b h3{font-size:19px}}
+.minis{display:grid;grid-template-columns:1fr;gap:6px 14px;margin-top:12px}
+@media(min-width:560px){.minis{grid-template-columns:1fr 1fr}}@media(min-width:900px){.minis{grid-template-columns:repeat(3,1fr)}}
+.mini{display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit;padding:6px;background:var(--surface,#fff);border-radius:8px}
+.mini img{width:64px;height:64px;object-fit:contain;flex:none;background:#fff;border-radius:6px}
+.mini span{display:flex;flex-direction:column;gap:2px;min-width:0}.mini b{font-size:13px;font-weight:600;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mini strong{font-size:14px;color:#c8101a}
+/* নতুন পণ্যের সারি */
+.fresh{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:none}.fresh::-webkit-scrollbar{display:none}
+.fr{flex:0 0 150px;scroll-snap-align:start;display:flex;flex-direction:column;gap:4px;padding:8px;background:var(--surface,#fff);border:1px solid var(--line,#e5e7eb);border-radius:10px;text-decoration:none;color:inherit}
+.fr img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff}.fr b{font-size:12.5px;font-weight:600;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.fr strong{color:#c8101a;font-size:14.5px}
+@media(min-width:900px){.fr{flex-basis:200px}}
+/* সুপারিশ শিরোনাম মাঝে */
+#products .sec-head{justify-content:center;text-align:center}
+.tabs{justify-content:center}
+.tab{border-radius:0;border:0;border-bottom:2px solid transparent;background:none;padding:8px 12px}.tab.on{background:none;color:#c8101a;border-bottom-color:#c8101a}
+.appband{background:linear-gradient(120deg,#2b1a6e,#7a45d6)}
+main>section.wrap{padding-top:6px!important;padding-bottom:6px!important;margin-top:0!important;margin-bottom:0!important}
+.sl{min-height:150px}.sl0{display:flex!important;align-items:center;background:#fff}
+.sl0 picture{width:100%}
+.fr img{object-fit:cover!important;aspect-ratio:1}
+.hot-img img{object-fit:cover!important}
+.mini img{object-fit:cover!important}
+.circles{padding-top:10px}
+@media(min-width:900px){
+ .circles{justify-content:flex-start!important;width:fit-content;max-width:100%;margin:0 auto}
+ .hot{grid-template-columns:240px 1fr!important}.hot-b{align-items:flex-start}.hot-b .btn{width:auto;padding:10px 28px}
+ .hot-img img{max-height:240px}
+}
+
 </style>
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"></head>
 <body id="top">
@@ -465,25 +544,37 @@ body{background:#f3f4f6}
       <button class="btn btn-line cart-btn" id="cart-open" type="button" aria-label="অর্ডার তালিকা দেখুন"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M3 4h2.5l2.2 11h10.6l2-8H6.4"/></svg><span class="lbl">তালিকা</span><span class="cart-count" id="cart-count" hidden>০</span></button>
     </nav>
   </div>
-  <nav class="catnav" aria-label="পণ্যের ধরন"><div class="wrap"><a href="./#products">সব পণ্য</a><a href="./?cat=cooker#products">ইন্ডাকশন ও ইনফ্রারেড কুকার</a><a href="./?cat=pressure#products">প্রেসার কুকার</a><a href="./?cat=kettle#products">ইলেকট্রিক কেটলি</a><a href="./?cat=blender#products">ব্লেন্ডার</a><a href="./?cat=rice#products">রাইস কুকার</a><a href="./?cat=multi#products">মিনি মাল্টি কুকার</a><a href="./?cat=frypan#products">ফ্রাইপ্যান ও তাওয়া</a><a href="./?cat=casserole#products">ক্যাসারোল</a><a href="./?cat=stove#products">গ্যাস চুলা</a><a href="kiam-product-price-in-bangladesh.html">দামের তালিকা</a><a href="infrared-vs-induction-cooker.html">কেনার গাইড</a></div></nav>
-</header>
+  </header>
 
 
 <main>
-  <section class="hero2 wrap">
-    <a class="hero-main" href="#products" aria-label="সব পণ্য দেখুন">
-      <picture><source type="image/webp" srcset="banner.webp"><img src="banner.jpg" alt="Kiam Product Bd এর কভার ছবি: প্রেসার কুকার, রাইস কুকার, ইন্ডাকশন কুকার, ফ্রাইপ্যান ও কেটলি" width="1200" height="630" fetchpriority="high"></picture>
-      <h1 class="sr-only">Kiam Product Bd: আপনার রান্নাঘরের বিশ্বস্ত সঙ্গী। ১০০% আসল Kiam পণ্য, সারা বাংলাদেশে ফ্রি হোম ডেলিভারি</h1>
-    </a>
-    <div class="hero-side">
-      <a class="tile t1" href="home-delivery-then-payment.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v10H3z"/><path d="M14 9h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><b>ফ্রি ডেলিভারি</b><span>সারা দেশে, ২-৩ দিনে</span></a>
-      <a class="tile t2" href="home-delivery-then-payment.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 9v.01M18 15v.01"/></svg><b>হাতে পেয়ে টাকা</b><span>অথবা বিকাশ, নগদ</span></a>
+  <h1 class="sr-only">Kiam Product Bd: আপনার রান্নাঘরের বিশ্বস্ত সঙ্গী। ১০০% আসল Kiam পণ্য, সারা বাংলাদেশে ফ্রি হোম ডেলিভারি</h1>
+  <section class="wrap"><nav class="circles" aria-label="পণ্যের ধরন"><a class="cc" href="./#products"><span class="ring"><b>সব</b></span><i>সব পণ্য</i></a><a class="cc" href="./?cat=cooker#products"><span class="ring"><picture><source type="image/webp" srcset="kiam-h-22-induction-cooker-2200w.webp"><img src="kiam-h-22-induction-cooker-2200w.jpg" alt="Kiam H-22 ইন্ডাকশন কুকার ২২০০ ওয়াট" width="120" height="120" loading="lazy" decoding="async"></picture></span><i>ইন্ডাকশন ও ইনফ্রারেড কুকার</i></a><a class="cc" href="./?cat=pressure#products"><span class="ring"><picture><source type="image/webp" srcset="kiam-premium-pressure-cooker-4-5-litre.webp"><img src="kiam-premium-pressure-cooker-4-5-litre.jpg" alt="Kiam প্রিমিয়াম ৪.৫ লিটার প্রেসার কুকার" width="120" height="120" loading="lazy" decoding="async"></picture></span><i>প্রেসার কুকার</i></a><a class="cc" href="./?cat=kettle#products"><span class="ring"><picture><source type="image/webp" srcset="kiam-bl-002-electric-kettle-1-8-litre.webp"><img src="kiam-bl-002-electric-kettle-1-8-litre.jpg" alt="Kiam BL-002 ইলেকট্রিক কেটলি, পানি ফুটলে নীল LED জ্বলে" width="120" height="120" loading="lazy" decoding="async"></picture></span><i>ইলেকট্রিক কেটলি</i></a><a class="cc" href="./?cat=blender#products"><span class="ring"><picture><source type="image/webp" srcset="kiam-bl-900-red-blender-750w.webp"><img src="kiam-bl-900-red-blender-750w.jpg" alt="Kiam BL-900 Red ব্লেন্ডার ৭৫০ ওয়াট, ৩টি স্টিলের জারসহ, কিয়াম মিক্সার ব্লেন্ডার" width="120" height="120" loading="lazy" decoding="async"></picture></span><i>ব্লেন্ডার</i></a><a class="cc" href="./?cat=rice#products"><span class="ring"><picture><source type="image/webp" srcset="kiam-401-rice-cooker-1-2-litre.webp"><img src="kiam-401-rice-cooker-1-2-litre.jpg" alt="Kiam 401 রাইস কুকার ১.২ লিটার, লাল বডি, ভাত রান্না হচ্ছে" width="120" height="120" loading="lazy" decoding="async"></picture></span><i>রাইস কুকার</i></a><a class="cc" href="./?cat=multi#products"><span class="ring"><picture><source type="image/webp" srcset="kiam-101-mini-multi-cooker-0-8-litre.webp"><img src="kiam-101-mini-multi-cooker-0-8-litre.jpg" alt="Kiam 101 মিনি মাল্টি কুকার ০.৮ লিটার, লাল বডি ও স্টিলের স্টিমার ট্রে" width="120" height="120" loading="lazy" decoding="async"></picture></span><i>মিনি মাল্টি কুকার</i></a><a class="cc" href="./?cat=frypan#products"><span class="ring"><picture><source type="image/webp" srcset="kiam-tri-ply-honeycomb-frypan-26cm.webp"><img src="kiam-tri-ply-honeycomb-frypan-26cm.jpg" alt="Kiam ট্রাই-প্লাই হানিকম্ব ফ্রাইপ্যান ২৬ সেমি, কাচের ঢাকনাসহ" width="120" height="120" loading="lazy" decoding="async"></picture></span><i>ফ্রাইপ্যান ও তাওয়া</i></a><a class="cc" href="./?cat=casserole#products"><span class="ring"><picture><source type="image/webp" srcset="kiam-natura-belly-casserole-26cm.webp"><img src="kiam-natura-belly-casserole-26cm.jpg" alt="Kiam Natura বেলি ক্যাসারোল ২৬ সেমি, স্টেইনলেস স্টিল ও কাচের ঢাকনাসহ" width="120" height="120" loading="lazy" decoding="async"></picture></span><i>ক্যাসারোল</i></a><a class="cc" href="./?cat=stove#products"><span class="ring"><picture><source type="image/webp" srcset="kiam-gas-stove-g-52-single-burner.webp"><img src="kiam-gas-stove-g-52-single-burner.jpg" alt="Kiam G-52 সিঙ্গেল বার্নার গ্যাস চুলা, লাল কাচের টপে ফুলের নকশা, স্টেইনলেস স্টিলের বডি ও কালো নব" width="120" height="120" loading="lazy" decoding="async"></picture></span><i>গ্যাস চুলা</i></a></nav></section>
+
+  <section class="wrap">
+    <div class="carousel" id="car"><div class="track"><a class="sl sl0" href="#products"><picture><source type="image/webp" srcset="banner.webp"><img src="banner.jpg" alt="Kiam Product Bd এর কভার ছবি: প্রেসার কুকার, রাইস কুকার, ইন্ডাকশন কুকার, ফ্রাইপ্যান ও কেটলি" width="1200" height="630" fetchpriority="high"></picture></a><a class="sl sl1" href="premium-pressure-cooker-4-5-litre.html"><div class="sl-t"><b>সারা দেশে ফ্রি হোম ডেলিভারি</b><span>২-৩ দিনের মধ্যে আপনার দরজায়</span><em>এখনই দেখুন →</em></div><div class="sl-i"><picture><source type="image/webp" srcset="kiam-premium-pressure-cooker-4-5-litre.webp"><img src="kiam-premium-pressure-cooker-4-5-litre.jpg" alt="Kiam প্রিমিয়াম ৪.৫ লিটার প্রেসার কুকার" width="260" height="260" loading="lazy" decoding="async"></picture></div></a><a class="sl sl2" href="kiam-electric-kettle-109-1-8-litre.html"><div class="sl-t"><b>পণ্য হাতে পেয়ে টাকা দিন</b><span>অথবা বিকাশ, নগদে</span><em>এখনই দেখুন →</em></div><div class="sl-i"><picture><source type="image/webp" srcset="kiam-electric-kettle-109-1-8-litre.webp"><img src="kiam-electric-kettle-109-1-8-litre.jpg" alt="Kiam ইলেকট্রিক কেটলি ১০৯, ১.৮ লিটার, লাল, আকাশি ও গোলাপি রঙে" width="260" height="260" loading="lazy" decoding="async"></picture></div></a><a class="sl sl3" href="kiam-401-rice-cooker-1-2-litre.html"><div class="sl-t"><b>১ বছরের ওয়ারেন্টি</b><span>নষ্ট পণ্য ৫ দিনে ফেরত</span><em>এখনই দেখুন →</em></div><div class="sl-i"><picture><source type="image/webp" srcset="kiam-401-rice-cooker-1-2-litre.webp"><img src="kiam-401-rice-cooker-1-2-litre.jpg" alt="Kiam 401 রাইস কুকার ১.২ লিটার, লাল বডি, ভাত রান্না হচ্ছে" width="260" height="260" loading="lazy" decoding="async"></picture></div></a></div><div class="dots"><button type="button" class="dot on" aria-label="স্লাইড 1"></button><button type="button" class="dot" aria-label="স্লাইড 2"></button><button type="button" class="dot" aria-label="স্লাইড 3"></button><button type="button" class="dot" aria-label="স্লাইড 4"></button></div></div>
+  </section>
+
+  <section class="wrap">
+    <div class="policy">
+      <a href="home-delivery-then-payment.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v10H3z"/><path d="M14 9h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span><b>ডেলিভারি, ফেরত ও পেমেন্টের নিয়ম</b><small>ফ্রি ডেলিভারি • ৫ দিনে ফেরত</small></span></a>
+      <a href="privacy-policy.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span><b>গোপনীয়তা নীতি</b><small>আপনার তথ্য নিরাপদ</small></span></a>
     </div>
   </section>
 
-    <section class="wrap">
-    <div class="sec-head"><h2>পণ্যের ধরন অনুযায়ী দেখুন</h2></div>
-    <div class="cattiles"><a class="ct" href="./?cat=cooker#products"><picture><source type="image/webp" srcset="kiam-h-22-induction-cooker-2200w.webp"><img src="kiam-h-22-induction-cooker-2200w.jpg" alt="Kiam H-22 ইন্ডাকশন কুকার ২২০০ ওয়াট" width="300" height="300" loading="lazy" decoding="async"></picture><span>ইন্ডাকশন ও ইনফ্রারেড কুকার</span></a><a class="ct" href="./?cat=pressure#products"><picture><source type="image/webp" srcset="kiam-premium-pressure-cooker-4-5-litre.webp"><img src="kiam-premium-pressure-cooker-4-5-litre.jpg" alt="Kiam প্রিমিয়াম ৪.৫ লিটার প্রেসার কুকার" width="300" height="300" loading="lazy" decoding="async"></picture><span>প্রেসার কুকার</span></a><a class="ct" href="./?cat=kettle#products"><picture><source type="image/webp" srcset="kiam-bl-002-electric-kettle-1-8-litre.webp"><img src="kiam-bl-002-electric-kettle-1-8-litre.jpg" alt="Kiam BL-002 ইলেকট্রিক কেটলি, পানি ফুটলে নীল LED জ্বলে" width="300" height="300" loading="lazy" decoding="async"></picture><span>ইলেকট্রিক কেটলি</span></a><a class="ct" href="./?cat=blender#products"><picture><source type="image/webp" srcset="kiam-bl-900-red-blender-750w.webp"><img src="kiam-bl-900-red-blender-750w.jpg" alt="Kiam BL-900 Red ব্লেন্ডার ৭৫০ ওয়াট, ৩টি স্টিলের জারসহ, কিয়াম মিক্সার ব্লেন্ডার" width="300" height="300" loading="lazy" decoding="async"></picture><span>ব্লেন্ডার</span></a><a class="ct" href="./?cat=rice#products"><picture><source type="image/webp" srcset="kiam-401-rice-cooker-1-2-litre.webp"><img src="kiam-401-rice-cooker-1-2-litre.jpg" alt="Kiam 401 রাইস কুকার ১.২ লিটার, লাল বডি, ভাত রান্না হচ্ছে" width="300" height="300" loading="lazy" decoding="async"></picture><span>রাইস কুকার</span></a><a class="ct" href="./?cat=multi#products"><picture><source type="image/webp" srcset="kiam-101-mini-multi-cooker-0-8-litre.webp"><img src="kiam-101-mini-multi-cooker-0-8-litre.jpg" alt="Kiam 101 মিনি মাল্টি কুকার ০.৮ লিটার, লাল বডি ও স্টিলের স্টিমার ট্রে" width="300" height="300" loading="lazy" decoding="async"></picture><span>মিনি মাল্টি কুকার</span></a><a class="ct" href="./?cat=frypan#products"><picture><source type="image/webp" srcset="kiam-tri-ply-honeycomb-frypan-26cm.webp"><img src="kiam-tri-ply-honeycomb-frypan-26cm.jpg" alt="Kiam ট্রাই-প্লাই হানিকম্ব ফ্রাইপ্যান ২৬ সেমি, কাচের ঢাকনাসহ" width="300" height="300" loading="lazy" decoding="async"></picture><span>ফ্রাইপ্যান ও তাওয়া</span></a><a class="ct" href="./?cat=casserole#products"><picture><source type="image/webp" srcset="kiam-natura-belly-casserole-26cm.webp"><img src="kiam-natura-belly-casserole-26cm.jpg" alt="Kiam Natura বেলি ক্যাসারোল ২৬ সেমি, স্টেইনলেস স্টিল ও কাচের ঢাকনাসহ" width="300" height="300" loading="lazy" decoding="async"></picture><span>ক্যাসারোল</span></a><a class="ct" href="./?cat=stove#products"><picture><source type="image/webp" srcset="kiam-gas-stove-g-52-single-burner.webp"><img src="kiam-gas-stove-g-52-single-burner.jpg" alt="Kiam G-52 সিঙ্গেল বার্নার গ্যাস চুলা, লাল কাচের টপে ফুলের নকশা, স্টেইনলেস স্টিলের বডি ও কালো নব" width="300" height="300" loading="lazy" decoding="async"></picture><span>গ্যাস চুলা</span></a></div>
+  <section class="wrap">
+    <div class="sec-head row"><h2 class="red">আজকের সেরা পণ্য</h2><a class="more" href="#products">সব পণ্য →</a></div>
+    <div class="hot">
+      <a class="hot-img" href="induction-cooker-h-22.html"><picture><source type="image/webp" srcset="kiam-h-22-induction-cooker-2200w.webp"><img src="kiam-h-22-induction-cooker-2200w.jpg" alt="Kiam H-22 ইন্ডাকশন কুকার ২২০০ ওয়াট" width="500" height="500" loading="lazy" decoding="async"></picture></a>
+      <div class="hot-b"><span class="wtag">১ বছরের ওয়ারেন্টি</span><h3><a href="induction-cooker-h-22.html">ইন্ডাকশন কুকার</a></h3><div class="hot-p">৩,৫৫০ টাকা</div>
+        <a class="btn btn-wa" data-wa data-item="ইন্ডাকশন কুকার H-22 (৩,৫৫০ টাকা)" href="https://wa.me/8801571394842" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.32A10 10 0 1 0 12 2zm5.8 14.2c-.25.7-1.45 1.34-2 1.4-.5.05-1.15.07-1.85-.15a17 17 0 0 1-1.7-.63c-3-1.3-4.95-4.3-5.1-4.5-.15-.2-1.2-1.6-1.2-3s.75-2.15 1-2.45c.25-.3.55-.37.75-.37h.55c.18 0 .42-.07.65.5.25.6.85 2.05.92 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.32.38-.45.5-.15.15-.3.3-.13.6.17.3.75 1.25 1.62 2 1.1 1 2.05 1.3 2.35 1.45.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.75.82 2.05.97.3.15.5.22.57.35.07.12.07.7-.18 1.4z"/></svg>অর্ডার করুন</a></div>
+    </div>
+    <div class="minis"><a class="mini" href="tri-ply-honeycomb-frypan-26cm.html"><picture><source type="image/webp" srcset="kiam-tri-ply-honeycomb-frypan-26cm.webp"><img src="kiam-tri-ply-honeycomb-frypan-26cm.jpg" alt="Kiam ট্রাই-প্লাই হানিকম্ব ফ্রাইপ্যান ২৬ সেমি, কাচের ঢাকনাসহ" width="120" height="120" loading="lazy" decoding="async"></picture><span><b>ট্রাই-প্লাই হানিকম্ব ফ্রাইপ্যান</b><strong>১,৬০০ টাকা</strong></span></a><a class="mini" href="premium-pressure-cooker-4-5-litre.html"><picture><source type="image/webp" srcset="kiam-premium-pressure-cooker-4-5-litre.webp"><img src="kiam-premium-pressure-cooker-4-5-litre.jpg" alt="Kiam প্রিমিয়াম ৪.৫ লিটার প্রেসার কুকার" width="120" height="120" loading="lazy" decoding="async"></picture><span><b>প্রিমিয়াম প্রেসার কুকার</b><strong>১,৭৫০ টাকা</strong></span></a><a class="mini" href="kiam-queen-pressure-cooker-2-5-litre.html"><picture><source type="image/webp" srcset="kiam-queen-pressure-cooker-2-5-litre.webp"><img src="kiam-queen-pressure-cooker-2-5-litre.jpg" alt="Kiam Queen ২.৫ লিটার প্রেসার কুকার, ইন্ডাকশন কুকারের ওপরে বসানো" width="120" height="120" loading="lazy" decoding="async"></picture><span><b>Kiam Queen প্রেসার কুকার ২.৫ লিটার</b><strong>১,২৯০ টাকা</strong></span></a><a class="mini" href="kiam-queen-pressure-cooker-4-5-litre-steel-inner-lid.html"><picture><source type="image/webp" srcset="kiam-queen-pressure-cooker-4-5-litre-steel-inner-lid.webp"><img src="kiam-queen-pressure-cooker-4-5-litre-steel-inner-lid.jpg" alt="Kiam Queen ৪.৫ লিটার প্রেসার কুকার, স্টেইনলেস স্টিল ইনার লিডসহ" width="120" height="120" loading="lazy" decoding="async"></picture><span><b>Kiam Queen প্রেসার কুকার ৪.৫ লিটার</b><strong>২,০০০ টাকা</strong></span></a><a class="mini" href="kiam-bl-900-red-blender-750w.html"><picture><source type="image/webp" srcset="kiam-bl-900-red-blender-750w.webp"><img src="kiam-bl-900-red-blender-750w.jpg" alt="Kiam BL-900 Red ব্লেন্ডার ৭৫০ ওয়াট, ৩টি স্টিলের জারসহ, কিয়াম মিক্সার ব্লেন্ডার" width="120" height="120" loading="lazy" decoding="async"></picture><span><b>Kiam BL-900 ব্লেন্ডার ৭৫০ ওয়াট (Red)</b><strong>৪,৪৯৯ টাকা</strong></span></a><a class="mini" href="kiam-thunder-mix-1800w-mixer-grinder.html"><picture><source type="image/webp" srcset="kiam-thunder-mix-1800w-mixer-grinder.webp"><img src="kiam-thunder-mix-1800w-mixer-grinder.jpg" alt="কিয়াম Thunder Mix ১৮০০ ওয়াট মিক্সার গ্রাইন্ডার, ৩টি স্টিলের জারসহ, দাম ৬,২৯৯ টাকা" width="120" height="120" loading="lazy" decoding="async"></picture><span><b>Kiam Thunder Mix মিক্সার গ্রাইন্ডার ১৮০০ ওয়াট</b><strong>৬,২৯৯ টাকা</strong></span></a></div>
+  </section>
+
+  <section class="wrap">
+    <div class="sec-head row"><h2>নতুন যোগ হওয়া পণ্য</h2><a class="more" href="#products">আরও দেখুন →</a></div>
+    <div class="fresh"><a class="fr" href="tri-ply-dosa-tawa-26cm.html"><picture><source type="image/webp" srcset="kiam-tri-ply-dosa-tawa-26cm.webp"><img src="kiam-tri-ply-dosa-tawa-26cm.jpg" alt="Kiam ট্রাই-প্লাই দোসা তাওয়া ২৬ সেমি, ওপরে গরম দোসা" width="300" height="300" loading="lazy" decoding="async"></picture><b>ট্রাই-প্লাই দোসা তাওয়া</b><strong>১,৩০০ টাকা</strong></a><a class="fr" href="kiam-natura-belly-casserole-26cm.html"><picture><source type="image/webp" srcset="kiam-natura-belly-casserole-26cm.webp"><img src="kiam-natura-belly-casserole-26cm.jpg" alt="Kiam Natura বেলি ক্যাসারোল ২৬ সেমি, স্টেইনলেস স্টিল ও কাচের ঢাকনাসহ" width="300" height="300" loading="lazy" decoding="async"></picture><b>Kiam Natura বেলি ক্যাসারোল</b><strong>১,৯৯৯ টাকা</strong></a><a class="fr" href="tri-ply-honeycomb-ruti-tawa-26cm.html"><picture><source type="image/webp" srcset="kiam-tri-ply-honeycomb-ruti-tawa-26cm.webp"><img src="kiam-tri-ply-honeycomb-ruti-tawa-26cm.jpg" alt="Kiam ট্রাই-প্লাই হানিকম্ব রুটি তাওয়া ২৬ সেমি, পাশে রুটি" width="300" height="300" loading="lazy" decoding="async"></picture><b>ট্রাই-প্লাই হানিকম্ব রুটি তাওয়া</b><strong>১,০০০ টাকা</strong></a><a class="fr" href="kiam-101-mini-multi-cooker.html"><picture><source type="image/webp" srcset="kiam-101-mini-multi-cooker-0-8-litre.webp"><img src="kiam-101-mini-multi-cooker-0-8-litre.jpg" alt="Kiam 101 মিনি মাল্টি কুকার ০.৮ লিটার, লাল বডি ও স্টিলের স্টিমার ট্রে" width="300" height="300" loading="lazy" decoding="async"></picture><b>Kiam মিনি মাল্টি কুকার</b><strong>১,৩৫০ টাকা</strong></a><a class="fr" href="kiam-electric-kettle-109-1-8-litre.html"><picture><source type="image/webp" srcset="kiam-electric-kettle-109-1-8-litre.webp"><img src="kiam-electric-kettle-109-1-8-litre.jpg" alt="Kiam ইলেকট্রিক কেটলি ১০৯, ১.৮ লিটার, লাল, আকাশি ও গোলাপি রঙে" width="300" height="300" loading="lazy" decoding="async"></picture><b>Kiam ইলেকট্রিক কেটলি ১০৯ (১.৮ লিটার)</b><strong>১,০৪৯ টাকা</strong></a><a class="fr" href="kiam-gas-stove-g-52-single-burner.html"><picture><source type="image/webp" srcset="kiam-gas-stove-g-52-single-burner.webp"><img src="kiam-gas-stove-g-52-single-burner.jpg" alt="Kiam G-52 সিঙ্গেল বার্নার গ্যাস চুলা, লাল কাচের টপে ফুলের নকশা, স্টেইনলেস স্টিলের বডি ও কালো নব" width="300" height="300" loading="lazy" decoding="async"></picture><b>Kiam গ্যাস চুলা G-52 (সিঙ্গেল বার্নার)</b><strong>২,৫৫০ টাকা</strong></a><a class="fr" href="rice-cooker-glass-lid-26cm.html"><picture><source type="image/webp" srcset="kiam-rice-cooker-glass-lid-26cm.webp"><img src="kiam-rice-cooker-glass-lid-26cm.jpg" alt="২.৮ লিটার রাইস কুকারের স্বচ্ছ কাচের ঢাকনা, ২৬ সেমি ব্যাস, স্টিলের কিনারা ও কালো নব" width="300" height="300" loading="lazy" decoding="async"></picture><b>রাইস কুকারের কাচের ঢাকনা ২৬ সেমি (২.৮ লিটার)</b><strong>৩০০ টাকা</strong></a><a class="fr" href="kiam-5702-rice-cooker-1-8-litre.html"><picture><source type="image/webp" srcset="kiam-5702-rice-cooker-1-8-litre.webp"><img src="kiam-5702-rice-cooker-1-8-litre.jpg" alt="Kiam 5702 রাইস কুকার ১.৮ লিটার, ফুলের নকশার লাল বডি ও কাচের ঢাকনা" width="300" height="300" loading="lazy" decoding="async"></picture><b>Kiam রাইস কুকার ১.৮ লিটার</b><strong>২,৪০০ টাকা</strong></a></div>
   </section>
 
   <section id="products" class="wrap">
@@ -1061,6 +1152,16 @@ body{background:#f3f4f6}
     a.href = "https://wa.me/" + NUM + "?text=" + encodeURIComponent(msg);
   });
 
+
+  var car = document.getElementById("car");
+  if (car) {
+    var tr = car.querySelector(".track"), ds = car.querySelectorAll(".dot"), n = ds.length, cur = 0, hold = false;
+    function go(i) { cur = (i + n) % n; tr.scrollTo({left: tr.clientWidth * cur, behavior: "smooth"}); }
+    tr.addEventListener("scroll", function () { var i = Math.round(tr.scrollLeft / tr.clientWidth); cur = i; ds.forEach(function (d, k) { d.classList.toggle("on", k === i); }); });
+    ds.forEach(function (d, k) { d.addEventListener("click", function () { go(k); }); });
+    car.addEventListener("touchstart", function () { hold = true; }, {passive: true});
+    setInterval(function () { if (!hold && !document.hidden) go(cur + 1); }, 4500);
+  }
   /* search, category, tabs */
   var cards = Array.prototype.slice.call(document.querySelectorAll("#products .card"));
   var qs = new URLSearchParams(location.search), q = (qs.get("q")||"").trim().toLowerCase(), cat = qs.get("cat")||"", tab = "all";
@@ -1111,6 +1212,6 @@ body{background:#f3f4f6}
   });
 })();
 </script>
-<script src="assistant-data.js?v=1796262857" defer></script><script src="assistant.js?v=1796262857" defer></script>
+<script src="assistant-data.js?v=1796293590" defer></script><script src="assistant.js?v=1796293590" defer></script>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script></body>
 </html>
