@@ -489,3 +489,9 @@ main>section.wrap{padding-top:6px!important;padding-bottom:6px!important;margin-
  .hot{grid-template-columns:240px 1fr!important}.hot-b{align-items:flex-start}.hot-b .btn{width:auto;padding:10px 28px}
  .hot-img img{max-height:240px}
 }
+@media(min-width:900px){
+ .circles{flex-wrap:wrap!important;overflow:visible!important;justify-content:center!important;width:auto!important;gap:14px 18px}
+ .catnav .wrap{flex-wrap:wrap;overflow:visible;justify-content:center}
+ .tabs,.fresh{flex-wrap:wrap}
+ .fresh{overflow:visible}
+}
