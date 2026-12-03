@@ -541,7 +541,7 @@ main>section.wrap{padding-top:6px!important;padding-bottom:6px!important;margin-
       <img src="logo.jpg" alt="Kiam Product Bd লোগো" width="56" height="56">
       <div><b>Kiam Product Bd</b><span>রান্নাঘরের পণ্য, ভালো জীবন</span></div>
     </a>
-    <form class="search" role="search" action="./" method="get">
+    <form class="search" role="search" action="./#products" method="get">
       <input type="search" name="q" placeholder="পণ্য খুঁজুন, যেমন: কুকার, কেটলি" aria-label="পণ্য খুঁজুন" autocomplete="off">
       <button type="submit" aria-label="খুঁজুন"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
     </form>
@@ -1172,11 +1172,29 @@ main>section.wrap{padding-top:6px!important;padding-bottom:6px!important;margin-
   var cards = Array.prototype.slice.call(document.querySelectorAll("#products .card"));
   var qs = new URLSearchParams(location.search), q = (qs.get("q")||"").trim().toLowerCase(), cat = qs.get("cat")||"", tab = "all";
   var CN = {"all": "সব পণ্য", "cooker": "ইন্ডাকশন ও ইনফ্রারেড কুকার", "pressure": "প্রেসার কুকার", "kettle": "ইলেকট্রিক কেটলি", "blender": "ব্লেন্ডার", "rice": "রাইস কুকার", "multi": "মিনি মাল্টি কুকার", "frypan": "ফ্রাইপ্যান ও তাওয়া", "casserole": "ক্যাসারোল", "stove": "গ্যাস চুলা"};
+
+  var SYN = [["রাইস","রাইচ","ভাত","rice","চাল","রাইজ"],["কুকার","কুকর","cooker","কুকা"],["প্রেসার","প্রেশার","pressure","প্রেসর"],["কেটলি","কেটল","কেটলী","kettle","জগ","পানি গরম"],["ব্লেন্ডার","ব্লেনডার","blender","মিক্সার","মিক্সী","মিক্সি","গ্রাইন্ডার","গ্রাইনডার","grinder","মিজার"],["চুলা","চুলো","চূলা","গ্যাস","গ্যাসের","stove","burner","বার্নার"],["ইন্ডাকশন","ইনডাকশন","induction","ইনফ্রারেড","ইনফ্রা","infrared","হিটার","ইলেকট্রিক চুলা"],["ফ্রাইপ্যান","ফ্রাই","প্যান","তাওয়া","তাওয়া","তাওা","pan","tawa","রুটি"],["ক্যাসারোল","ক্যাসেরোল","casserole","হাঁড়ি","পাত্র","হট পট"],["মাল্টি","মিনি","multi","ছোট"],["ঢাকনা","ঢাকনি","lid","গ্লাস"]];
+  function bigrams(w) { var r = []; for (var i = 0; i < w.length - 1; i++) r.push(w.substr(i, 2)); return r; }
+  var words = q.split(/\s+/).filter(Boolean);
+  var terms = [];
+  words.forEach(function (w) {
+    terms.push(w);
+    SYN.forEach(function (g) { if (g.some(function (x) { return x.toLowerCase() === w || (w.length > 2 && x.toLowerCase().indexOf(w) === 0); })) g.forEach(function (x) { terms.push(x.toLowerCase()); }); });
+  });
+  function hit(t) {
+    for (var i = 0; i < terms.length; i++) if (t.indexOf(terms[i]) >= 0) return true;
+    for (var j = 0; j < words.length; j++) {
+      var w = words[j]; if (w.length < 3) continue;
+      var bg = bigrams(w), m = 0; bg.forEach(function (b) { if (t.indexOf(b) >= 0) m++; });
+      if (bg.length && m / bg.length >= 0.99) return true;
+    }
+    return false;
+  }
   function apply() {
     var shown = 0;
     cards.forEach(function (c, i) {
       var ok = true, t = c.textContent.toLowerCase();
-      if (q && t.indexOf(q) < 0 && (c.id||"").toLowerCase().indexOf(q) < 0) ok = false;
+      if (q && !hit(t)) ok = false;
       if (cat && c.getAttribute("data-cat") !== cat) ok = false;
       if (tab === "new" && i < cards.length - 8) ok = false;
       if (tab === "cheap") { var b = c.querySelector("[data-add]"); var pr = parseInt(b && b.getAttribute("data-price") || "0", 10); if (!(pr > 0 && pr <= 1500)) ok = false; }
@@ -1218,6 +1236,6 @@ main>section.wrap{padding-top:6px!important;padding-bottom:6px!important;margin-
   });
 })();
 </script>
-<script src="assistant-data.js?v=1796294330" defer></script><script src="assistant.js?v=1796294330" defer></script>
+<script src="assistant-data.js?v=1796294584" defer></script><script src="assistant.js?v=1796294584" defer></script>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script></body>
 </html>
